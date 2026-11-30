@@ -44,6 +44,9 @@ cat >$XDG_CONFIG_HOME/usernetes/crio/crio.conf <<EOF
   [crio.network]
     network_dir = "/etc/cni/net.d/"
     plugin_dirs = ["/opt/cni/bin/"]
+  [crio.nri]
+    enable_nri = true
+    nri_listen = "/var/run/nri/nri.sock"
 EOF
 
 exec crio \

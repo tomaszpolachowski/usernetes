@@ -428,6 +428,8 @@ EOF
 [Unit]
 Description=Usernetes kube-network-policies service
 BindsTo=u7s-kube-apiserver.service
+Requires=u7s-kubelet-${cri}.service
+After=u7s-kubelet-${cri}.service
 PartOf=u7s-node.target
 
 [Service]

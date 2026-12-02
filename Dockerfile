@@ -1,8 +1,8 @@
 ### Version definitions
 # use ./hack/show-latest-releases.sh to get the latest releases
 
-ARG ROOTLESSKIT_COMMIT=v3.3.0
-ARG CRIO_COMMIT=v1.37.4
+ARG ROOTLESSKIT_COMMIT=v3.4.0
+ARG CRIO_COMMIT=v1.37.5
 
 ARG KUBE_NODE_COMMIT=v1.37.3
 

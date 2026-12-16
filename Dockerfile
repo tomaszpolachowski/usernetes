@@ -15,10 +15,10 @@ ARG CNI_PLUGINS_RELEASE=v1.10.0
 ARG FLANNEL_CNI_PLUGIN_RELEASE=v1.10.0-flannel1
 ARG FLANNEL_RELEASE=v0.28.11
 ARG KUBE_NETWORK_POLICIES_RELEASE=v1.1.3
-ARG ETCD_RELEASE=v3.7.4
+ARG ETCD_RELEASE=v3.7.5
 ARG CFSSL_RELEASE=1.7.2
 ARG WG_TOOLS_RELEASE=v1.0.20260223
-ARG CRI_TOOLS_RELEASE=v1.37.0
+ARG CRI_TOOLS_RELEASE=v1.38.0
 
 ARG ALPINE_RELEASE=3.25
 ARG GO_RELEASE=1.27.5
@@ -84,7 +84,7 @@ WORKDIR /go/src/github.com/kubernetes-sigs/cri-tools
 ARG CRI_TOOLS_RELEASE
 RUN git pull && git checkout ${CRI_TOOLS_RELEASE}
 RUN CGO_ENABLED=1 go build -mod=vendor -o /out/crictl \
-  -ldflags ' -X sigs.k8s.io/cri-tools/pkg/version.Version=1.37.0 -linkmode external -extldflags "-static"' \
+  -ldflags ' -X sigs.k8s.io/cri-tools/pkg/version.Version=1.38.0 -linkmode external -extldflags "-static"' \
   sigs.k8s.io/cri-tools/cmd/crictl
 
 ### conmon (conmon-build)
